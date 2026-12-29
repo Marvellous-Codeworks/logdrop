@@ -1,7 +1,6 @@
 import { LOGDROP_VERSION } from "./version";
 
-const FONTS_HREF =
-  "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap";
+const FONTS_HREF = "/fonts/fonts.css";
 
 // Keep in sync with THEME_STORAGE_KEY in ./theme-toggle.ts — this is the
 // plain-JS copy used by server-rendered pages that ship no JS bundle, so it
